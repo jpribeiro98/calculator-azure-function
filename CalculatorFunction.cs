@@ -8,7 +8,7 @@ using Microsoft.OpenApi.Models;
 using Newtonsoft.Json;
 using System.Net;
 
-//adicionado o primeiro commit
+
 namespace Calculator
 {
 
